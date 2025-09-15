@@ -1,0 +1,92 @@
+/* === register.css === */
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.register-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  background: #f1f5f9;
+}
+
+.register-container {
+  width: 100%;
+  max-width: 400px;
+  background: #ffffff;
+  padding: 40px 32px;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.register-container h2 {
+  font-size: 26px;
+  margin-bottom: 24px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.register-container input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+
+.register-container input:focus {
+  border-color: #7c3aed;
+  outline: none;
+}
+
+.register-container button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #7c3aed, #06b6d4);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.register-container button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 2px 12px rgba(124, 58, 237, 0.25);
+}
+
+.register-message {
+  margin-top: 20px;
+  color: #334155;
+  font-size: 14px;
+}
+.register-login-link {
+  margin-top: 24px;
+  font-size: 14px;
+  color: #475569;
+}
+
+.register-login-link a {
+  color: #7c3aed;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-login-link a:hover {
+  text-decoration: underline;
+}
